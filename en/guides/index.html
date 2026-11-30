@@ -77,10 +77,13 @@ figure{margin:14px 0 0}figcaption{color:var(--mut);font-size:13px;margin-top:8px
   <a href="#cash">5. Cash and ATM<span>Withdrawals and deposits</span></a>
   <a href="#balance">6. Balance<span>Why it differs from the bank</span></a>
   <a href="#fx">7. Foreign-currency purchases<span>USD and Gulf currencies</span></a>
-  <a href="#simple">8. Simple mode<span>Summary only</span></a>
-  <a href="#backup">9. Backup<span>Moving between devices</span></a>
-  <a href="#privacy">10. Privacy<span>What the app reads</span></a>
-  <a href="#faq">11. FAQ<span>Problems and fixes</span></a>
+  <a href="#bills">8. Commitments<span>Bills, instalments, savings groups</span></a>
+  <a href="#debts">9. Debts<span>What you owe and what is owed to you</span></a>
+  <a href="#held">10. Money you hold for others<span>And a card a relative uses</span></a>
+  <a href="#save">11. Savings opportunities<span>Double charges, price rises, fees</span></a>
+  <a href="#backup">12. Backup<span>Moving between devices</span></a>
+  <a href="#privacy">13. Privacy<span>What the app reads</span></a>
+  <a href="#faq">14. FAQ<span>Problems and fixes</span></a>
 </div>
 </section>
 
@@ -191,9 +194,9 @@ figure{margin:14px 0 0}figcaption{color:var(--mut);font-size:13px;margin-top:8px
 <ul>
 <li><b>Spent:</b> everything that left your accounts this month, excluding transfers between your own accounts, savings, and ATM withdrawals when cash tracking is on.</li>
 <li><b>Income:</b> money that came in from outside your accounts. A cash deposit or a transfer from your other account is not income.</li>
-<li><b>Budget left / Salary left:</b> the label tells you what the remaining amount is based on. If you set a budget it is the remainder of that; otherwise of your salary; otherwise of this month's income. In simple mode, when your known bank balance is lower than that remainder, the balance is used and the screen says so.</li>
+<li><b>Budget left / Salary left:</b> the label tells you what the remaining amount is based on: a budget you set, otherwise your salary. When your known bank balance is lower than that, the balance is used and the screen says so; when the money you hold for others is more than your balance, it says nothing is left to spend now. Tap the big number to see “Spent this month” and then “Income this month”.</li>
 <li><b>You can spend … per day:</b> the remaining amount divided by the days left until the end of your financial month.</li>
-<li><b>Explain this number:</b> a button under each card that breaks any figure down into its transactions.</li>
+<li><b>The bell:</b> next to the refresh button, with what needs your decision, the most money first: a large amount not counted yet, a possible double charge, a transfer that may be a loan, a payee with no category.</li>
 <li><b>Is this number wrong?</b> a small link under “Spent this month” lists the transactions behind it, largest first; tap “Not spending” on anything that is not yours to move it to Trash (the figure updates at once), or tap the row to fix its category.</li>
 </ul>
 <div class="tip">Over budget but still within your salary? The explanation under the card mentions both.</div>
@@ -243,21 +246,59 @@ figure{margin:14px 0 0}figcaption{color:var(--mut);font-size:13px;margin-top:8px
 <p>The euro, the pound sterling and the Egyptian pound are converted at an approximate rate fixed in the app and marked with ≈; enter the actual amount from your bank statement to replace it. Other currencies stay in their own currency until you enter the riyal amount.</p>
 </section>
 
-<section class="card" id="simple">
-<h2>8. Simple mode</h2>
-<p>From <kbd>Settings → Simple mode</kbd>. The home screen shows how much you spent, how much you can spend per day, income and remaining, your balance and cash, the top three categories and the last three transactions. The bottom bar has Home, the add button and Settings only. “Show full details” brings everything back.</p>
-<p>New users start in simple mode automatically.</p>
+<section class="card" id="bills">
+<h2>8. Commitments</h2>
+<p>The “Bills” button on Home gathers what repeats for you:</p>
+<ul>
+<li><b>Bills and subscriptions:</b> found from repeated payments to the same payee, with the last recorded payment and the expected date of the next. What is expected before your month ends is set aside from “what is left”, and the app reminds you before it is due.</li>
+<li><b>Yearly commitments:</b> insurance or a renewal that repeats once a year. Its amount is set aside as the date approaches, and a “price went up” tag shows if it rose.</li>
+<li><b>Instalments:</b> Tabby, Tamara and similar plans, with what is paid, what is left and the next instalment. When a charge names only the company, the app asks which plan it belongs to; finished plans are listed by the date of their last instalment.</li>
+<li><b>Savings groups (jam‘iya):</b> add the group with its amount, number of months and your payout month. Payments are not spending and the payout is not income, but this month’s payment is taken out of “what is left”. Payments and payouts can also be recorded in cash.</li>
+</ul>
+<div class="tip">Dates are estimates from the last payment, and the amount shown is the last recorded payment.</div>
+</section>
+
+<section class="card" id="debts">
+<h2>9. Debts</h2>
+<p>Under Bills there is a “Debts” section with two sides: <b>You owe</b> (money you borrowed) and <b>Owed to you</b> (a loan you gave). Neither counts as income or spending.</p>
+<ul>
+<li>Tap “Add a debt or loan”, type the name, then pick the transfer from your accounts or record the amount in cash.</li>
+<li>Each person has a page with what was given, what came back and what is left, plus an optional due date and note.</li>
+<li>A debt due before your month ends is set aside from “what is left”, and you are reminded before the date.</li>
+<li>Ask Faed: “How much do I owe?” or “What is owed to me?”.</li>
+</ul>
+<p>Bank loans and financing are not part of Debts.</p>
+</section>
+
+<section class="card" id="held">
+<h2>10. Money you hold for others, and a card a relative uses</h2>
+<ul>
+<li><b>Money you hold for others:</b> set the incoming amount to “Held for someone (not mine)” and type the owner’s name. What you pass on to them by transfer or in cash is deducted, and none of it counts as income or spending.</li>
+<li><b>Your card in a relative’s hands:</b> in <kbd>Settings → Me &amp; my salary → Cards used by someone else</kbd> say who has the card and since when. Choose “held money” if they spend money of theirs that you hold, or “family” if you pay for them. Online purchases and your subscriptions stay yours unless you turn on “Buys online with it”.</li>
+<li>If they spend more than what you hold for them, their purchases appear under “Money you hold for others” so you can choose “Money for them reached me” or “I pay for them”.</li>
+</ul>
+</section>
+
+<section class="card" id="save">
+<h2>11. Savings opportunities</h2>
+<p>In Expenses, under “Where your money went”, a “ways to save” line appears when there is one:</p>
+<ul>
+<li><b>A possible double charge:</b> the same amount to the same payee within minutes, so you can ask your bank for it back.</li>
+<li><b>Subscriptions whose price went up</b>, and how much more that costs a year.</li>
+<li><b>Bank fees</b> over the last 12 months.</li>
+</ul>
+<p>And ask Faed: “How can I save?”.</p>
 </section>
 
 <section class="card" id="backup">
-<h2>9. Backup and moving between devices</h2>
+<h2>12. Backup and moving between devices</h2>
 <p>Your data lives on your phone only. From <kbd>Settings → Backup → Save a copy</kbd> you get a file containing transactions, categories, balances and all settings. On the new device choose <kbd>Restore your backup and skip setup</kbd> on the first screen.</p>
 <p>When you move to a new phone with Android's “copy apps &amp; data”, the app's data travels with it (on some manufacturers' phones this may not work, so keep a backup before moving). Nothing is copied to any cloud.</p>
 
 </section>
 
 <section class="card" id="privacy">
-<h2>10. Privacy in brief</h2>
+<h2>13. Privacy in brief</h2>
 <ul>
 <li>The app has no internet permission. Nothing leaves your phone.</li>
 <li>It reads messages from the senders you chose only, and ignores OTP codes.</li>
@@ -268,7 +309,7 @@ figure{margin:14px 0 0}figcaption{color:var(--mut);font-size:13px;margin-top:8px
 </section>
 
 <section class="card" id="faq">
-<h2>11. FAQ</h2>
+<h2>14. FAQ</h2>
 <details><summary>A transaction appeared that is not real</summary><p>Open it and tap “Not a real transaction? Delete it”. If a bank message was misread, tap “Misread? Report it” so we receive the format and fix it.</p></details>
 <details><summary>My spending is high but I did not spend that much</summary><p>Tap “Is this number wrong?” under the amount on Home. The transactions are listed largest first: categorise a transfer to your other account as “Between my accounts”, a pass-through amount as “Held for someone”, and tap “Not spending” on anything that is not yours.</p></details>
 <details><summary>A message from my bank was not read</summary><p>A “Messages I could not read” card appears on Home when messages with amounts were not understood, and a warning card when a whole bank has not been understood for more than a week (usually because the bank changed its wording). Share them masked so reading can be updated.</p></details>
