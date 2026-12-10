@@ -1,0 +1,16 @@
+# Faed (فائض)
+
+> Faed is a free Android budget app for Saudi Arabia. It reads the bank SMS already on the phone, works out spending, income, bills and what is left of the salary, and keeps every number on the device: the app has no internet permission.
+
+- Get it on Google Play: https://play.google.com/store/apps/details?id=app.faed
+- Languages: Arabic and English
+- Support: support@faed.app
+
+## Pages
+
+- [Home (Arabic)](https://faed.app/): what Faed does
+- [Home (English)](https://faed.app/en/)
+- [Guides (Arabic)](https://faed.app/guides/): getting started, banks, categories, cash, balances, commitments, debts, backups, FAQ
+- [Guides (English)](https://faed.app/en/guides/)
+- [Privacy policy](https://faed.app/privacy/): what the app reads and why, and that nothing leaves the phone
+- [Delete your data](https://faed.app/delete-data/)

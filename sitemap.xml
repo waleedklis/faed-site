@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://faed.app/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://faed.app/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://faed.app/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://faed.app/"/>
+  </url>
+  <url>
+    <loc>https://faed.app/en/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://faed.app/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://faed.app/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://faed.app/"/>
+  </url>
+  <url>
+    <loc>https://faed.app/guides/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://faed.app/guides/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://faed.app/en/guides/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://faed.app/guides/"/>
+  </url>
+  <url>
+    <loc>https://faed.app/en/guides/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://faed.app/guides/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://faed.app/en/guides/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://faed.app/guides/"/>
+  </url>
+  <url>
+    <loc>https://faed.app/forum/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://faed.app/forum/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://faed.app/en/forum/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://faed.app/forum/"/>
+  </url>
+  <url>
+    <loc>https://faed.app/en/forum/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://faed.app/forum/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://faed.app/en/forum/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://faed.app/forum/"/>
+  </url>
+  <url>
+    <loc>https://faed.app/privacy/</loc>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://faed.app/delete-data/</loc>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+</urlset>
